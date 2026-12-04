@@ -1,0 +1,11 @@
+# Carpetas pesadas o de trabajo local excluidas de GitHub / Cloudflare Pages
+fotosparaantingraviy/
+fotos_procesadas/
+entregables/
+
+# Temporales de Excel, Python y sistema
+~$*.xlsx
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
