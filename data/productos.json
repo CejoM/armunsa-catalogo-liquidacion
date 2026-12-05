@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:36:49Z",
+  "updatedAt": "2026-12-05T16:21:05Z",
   "company": "Inversiones Armunsa E.I.R.L.",
   "whatsapp": "51948206358",
   "whatsappDisplay": "948 206 358",
@@ -18,9 +18,9 @@
       "boxTotal": 100.0,
       "savingsPct": 17,
       "inicial": 0,
-      "compras": 0,
+      "compras": 1550,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 1550,
       "photos": [
         "assets/img/taza1.jpg",
         "assets/img/taza2.jpg",
@@ -39,9 +39,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 400,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 400,
       "photos": [
         "assets/img/calculadora1.jpg",
         "assets/img/calculadora2.jpg"
@@ -59,9 +59,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 300,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 300,
       "photos": [
         "assets/img/audifono1.jpg",
         "assets/img/audifono2.jpg",
@@ -80,9 +80,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 300,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 300,
       "photos": [
         "assets/img/cuaderno2.jpg",
         "assets/img/cuaderno1.jpg"
@@ -100,9 +100,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 220,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 220,
       "photos": [
         "assets/img/tijera1.jpg",
         "assets/img/tijera2.jpg"
@@ -140,9 +140,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 150,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 150,
       "photos": [
         "assets/img/vasos2.jpg",
         "assets/img/vasos1.jpg"
@@ -160,9 +160,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 140,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 140,
       "photos": [
         "assets/img/2tijeras3.jpg",
         "assets/img/2tijeras1.jpg",
@@ -181,9 +181,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 139,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 139,
       "photos": [
         "assets/img/frutero1.jpg",
         "assets/img/frutero3.jpg",
@@ -202,9 +202,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 110,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 110,
       "photos": [
         "assets/img/linterna1.jpg",
         "assets/img/linterna2.jpg"
@@ -222,9 +222,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 80,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 80,
       "photos": [
         "assets/img/cpanero2.jpg",
         "assets/img/cpanero1.jpg"
@@ -242,9 +242,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 80,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 80,
       "photos": [
         "assets/img/destornilladores1.jpg"
       ]
@@ -261,9 +261,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 80,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 80,
       "photos": [
         "assets/img/cutertijera3.jpg",
         "assets/img/cutertijera1.jpg",
@@ -282,9 +282,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 18,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 18,
       "photos": [
         "assets/img/comedero2.jpg",
         "assets/img/comedero1.jpg"
@@ -321,9 +321,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 74,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 74,
       "photos": [
         "assets/img/cpescador1.jpg",
         "assets/img/cpescador2.jpg"
@@ -341,9 +341,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 20,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 20,
       "photos": [
         "assets/img/pelador2.jpg",
         "assets/img/pelador3.jpg",
@@ -362,9 +362,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 44,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 44,
       "photos": [
         "assets/img/3tijeras2.jpg",
         "assets/img/3tijeras1.jpg"
@@ -382,9 +382,9 @@
       "boxTotal": null,
       "savingsPct": null,
       "inicial": 0,
-      "compras": 0,
+      "compras": 40,
       "ventas": 0,
-      "disponible": 0,
+      "disponible": 40,
       "photos": [
         "assets/img/3peines1.jpg",
         "assets/img/3peines2.jpg"
