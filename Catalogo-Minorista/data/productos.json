@@ -1,0 +1,261 @@
+{
+  "updatedAt": "2026-12-05T18:11:50Z",
+  "company": "Inversiones Armunsa E.I.R.L.",
+  "whatsapp": "51948206358",
+  "whatsappDisplay": "948 206 358",
+  "minPurchase": "1 unidad",
+  "validity": "Hasta agotar stock",
+  "products": [
+    {
+      "id": 1,
+      "order": 1,
+      "num": "01",
+      "name": "Taza colores",
+      "priceUnit": 3.13,
+      "porcentaje": 0.25,
+      "disponible": 1550,
+      "photos": [
+        "assets/img/taza1.jpg",
+        "assets/img/taza2.jpg",
+        "assets/img/taza3.jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "order": 2,
+      "num": "02",
+      "name": "Calculadora",
+      "priceUnit": 3.75,
+      "porcentaje": 0.25,
+      "disponible": 400,
+      "photos": [
+        "assets/img/calculadora1.jpg",
+        "assets/img/calculadora2.jpg"
+      ]
+    },
+    {
+      "id": 3,
+      "order": 3,
+      "num": "03",
+      "name": "Audifono Ewtto",
+      "priceUnit": 3.13,
+      "porcentaje": 0.25,
+      "disponible": 300,
+      "photos": [
+        "assets/img/audifono1.jpg",
+        "assets/img/audifono2.jpg",
+        "assets/img/audifono3.jpg"
+      ]
+    },
+    {
+      "id": 4,
+      "order": 4,
+      "num": "04",
+      "name": "Cuaderno de apuntes",
+      "priceUnit": 2.38,
+      "porcentaje": 0.25,
+      "disponible": 300,
+      "photos": [
+        "assets/img/cuaderno2.jpg",
+        "assets/img/cuaderno1.jpg"
+      ]
+    },
+    {
+      "id": 5,
+      "order": 5,
+      "num": "05",
+      "name": "Tijera pequeña",
+      "priceUnit": 1.63,
+      "porcentaje": 0.25,
+      "disponible": 220,
+      "photos": [
+        "assets/img/tijera1.jpg",
+        "assets/img/tijera2.jpg"
+      ]
+    },
+    {
+      "id": 6,
+      "order": 6,
+      "num": "06",
+      "name": "Gafas protectoras",
+      "priceUnit": 1.88,
+      "porcentaje": 0.25,
+      "disponible": 0,
+      "photos": [
+        "assets/img/gafas2.jpg",
+        "assets/img/gafas1.jpg"
+      ]
+    },
+    {
+      "id": 7,
+      "order": 7,
+      "num": "07",
+      "name": "Set de Vasos Pisqueros",
+      "priceUnit": 5.5,
+      "porcentaje": 0.25,
+      "disponible": 150,
+      "photos": [
+        "assets/img/vasos2.jpg",
+        "assets/img/vasos1.jpg"
+      ]
+    },
+    {
+      "id": 8,
+      "order": 8,
+      "num": "08",
+      "name": "Set de 2 Tijeras",
+      "priceUnit": 2.88,
+      "porcentaje": 0.25,
+      "disponible": 140,
+      "photos": [
+        "assets/img/2tijeras3.jpg",
+        "assets/img/2tijeras1.jpg",
+        "assets/img/2tijeras2.jpg"
+      ]
+    },
+    {
+      "id": 9,
+      "order": 9,
+      "num": "09",
+      "name": "Frutero de plastico",
+      "priceUnit": 2.38,
+      "porcentaje": 0.25,
+      "disponible": 139,
+      "photos": [
+        "assets/img/frutero1.jpg",
+        "assets/img/frutero3.jpg",
+        "assets/img/frutero2.jpg"
+      ]
+    },
+    {
+      "id": 10,
+      "order": 10,
+      "num": "10",
+      "name": "Linterna LED para Cabeza",
+      "priceUnit": 5.5,
+      "porcentaje": 0.25,
+      "disponible": 110,
+      "photos": [
+        "assets/img/linterna1.jpg",
+        "assets/img/linterna2.jpg"
+      ]
+    },
+    {
+      "id": 11,
+      "order": 11,
+      "num": "11",
+      "name": "Cuchillo Panero 30 cm",
+      "priceUnit": 2.38,
+      "porcentaje": 0.25,
+      "disponible": 80,
+      "photos": [
+        "assets/img/cpanero2.jpg",
+        "assets/img/cpanero1.jpg"
+      ]
+    },
+    {
+      "id": 12,
+      "order": 12,
+      "num": "12",
+      "name": "Set de 6 Destornilladores",
+      "priceUnit": 3.0,
+      "porcentaje": 0.25,
+      "disponible": 80,
+      "photos": [
+        "assets/img/destornilladores1.jpg"
+      ]
+    },
+    {
+      "id": 13,
+      "order": 13,
+      "num": "13",
+      "name": "Set Cuter + Tijera",
+      "priceUnit": 2.88,
+      "porcentaje": 0.25,
+      "disponible": 80,
+      "photos": [
+        "assets/img/cutertijera3.jpg",
+        "assets/img/cutertijera1.jpg",
+        "assets/img/cutertijera2.jpg"
+      ]
+    },
+    {
+      "id": 14,
+      "order": 14,
+      "num": "14",
+      "name": "Comedero de Perros",
+      "priceUnit": 3.63,
+      "porcentaje": 0.25,
+      "disponible": 18,
+      "photos": [
+        "assets/img/comedero2.jpg",
+        "assets/img/comedero1.jpg"
+      ]
+    },
+    {
+      "id": 15,
+      "order": 15,
+      "num": "15",
+      "name": "Cuchillo de Cocina 7\"",
+      "priceUnit": 2.38,
+      "porcentaje": 0.25,
+      "disponible": 0,
+      "photos": [
+        "assets/img/ccocina1.jpg"
+      ]
+    },
+    {
+      "id": 16,
+      "order": 16,
+      "num": "16",
+      "name": "Cuchillo pescador 7\"",
+      "priceUnit": 2.38,
+      "porcentaje": 0.25,
+      "disponible": 74,
+      "photos": [
+        "assets/img/cpescador1.jpg",
+        "assets/img/cpescador2.jpg"
+      ]
+    },
+    {
+      "id": 17,
+      "order": 17,
+      "num": "17",
+      "name": "Pelador de Papa Facusa",
+      "priceUnit": 3.13,
+      "porcentaje": 0.25,
+      "disponible": 20,
+      "photos": [
+        "assets/img/pelador2.jpg",
+        "assets/img/pelador3.jpg",
+        "assets/img/pelador1.jpg"
+      ]
+    },
+    {
+      "id": 18,
+      "order": 18,
+      "num": "18",
+      "name": "Set de 3 Tijeras",
+      "priceUnit": 3.38,
+      "porcentaje": 0.25,
+      "disponible": 44,
+      "photos": [
+        "assets/img/3tijeras2.jpg",
+        "assets/img/3tijeras1.jpg"
+      ]
+    },
+    {
+      "id": 19,
+      "order": 19,
+      "num": "19",
+      "name": "Set de 3 Peines",
+      "priceUnit": 2.5,
+      "porcentaje": 0.25,
+      "disponible": 40,
+      "photos": [
+        "assets/img/3peines1.jpg",
+        "assets/img/3peines2.jpg"
+      ]
+    }
+  ]
+}
