@@ -36,6 +36,8 @@
 
 &#x20; - \*\*Precio por caja\*\* (únicamente cuando corresponda según el Excel; si la celda de precio por caja está vacía, en `0` o sin precio, significa que la venta por caja no está disponible y debe omitirse por completo el bloque de precio por caja).
 
+\- \*\*Redondeo de precios en `Catalogo-Minorista`:\*\* Todos los precios minoristas se redondean siempre a la décima más cercana (1 decimal, terminando el último decimal en `0`; por ejemplo, `3.88` → `3.90`, `2.34` → `2.30`), aplicando en Excel la fórmula `=REDONDEAR(PrecioDocena*(1+Porcentaje);1)` (`ROUND(...,1)` en OpenXML) con formato de visualización a 2 decimales (`0.00`).
+
 
 
 \## 4. Procesamiento de imágenes

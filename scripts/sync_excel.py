@@ -169,19 +169,19 @@ def load_excel_products(xlsx_path: str):
             else None
         )
 
-        # Formula obligatoria minorista: REDONDEAR(PrecioDocena * (1 + Porcentaje), 2)
+        # Formula obligatoria minorista: REDONDEAR(PrecioDocena * (1 + Porcentaje), 1) -> segundo decimal siempre en 0
         if "porcentaje" in col_map:
             porcentaje = to_number(r.get(col_map["porcentaje"]), 0.25)
             p_dec = Decimal(str(round(price_dozen, 4)))
             pct_dec = Decimal(str(round(porcentaje, 6)))
-            price_unit = float((p_dec * (Decimal("1") + pct_dec)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+            price_unit = float((p_dec * (Decimal("1") + pct_dec)).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
         elif "minorista" in col_map and r.get(col_map["minorista"]) not in (None, ""):
             porcentaje = 0.25
-            price_unit = float(Decimal(str(round(to_number(r.get(col_map["minorista"]), 0.0), 4))).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+            price_unit = float(Decimal(str(round(to_number(r.get(col_map["minorista"]), 0.0), 4))).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
         else:
             porcentaje = 0.25
             p_dec = Decimal(str(round(price_dozen, 4)))
-            price_unit = float((p_dec * Decimal("1.25")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+            price_unit = float((p_dec * Decimal("1.25")).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
 
         products.append(
             {

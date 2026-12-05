@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:11:50Z",
+  "updatedAt": "2026-12-05T20:39:05Z",
   "company": "Inversiones Armunsa E.I.R.L.",
   "whatsapp": "51948206358",
   "whatsappDisplay": "948 206 358",
@@ -11,7 +11,7 @@
       "order": 1,
       "num": "01",
       "name": "Taza colores",
-      "priceUnit": 3.13,
+      "priceUnit": 3.1,
       "porcentaje": 0.25,
       "disponible": 1550,
       "photos": [
@@ -25,7 +25,7 @@
       "order": 2,
       "num": "02",
       "name": "Calculadora",
-      "priceUnit": 3.75,
+      "priceUnit": 3.8,
       "porcentaje": 0.25,
       "disponible": 400,
       "photos": [
@@ -38,7 +38,7 @@
       "order": 3,
       "num": "03",
       "name": "Audifono Ewtto",
-      "priceUnit": 3.13,
+      "priceUnit": 3.1,
       "porcentaje": 0.25,
       "disponible": 300,
       "photos": [
@@ -52,7 +52,7 @@
       "order": 4,
       "num": "04",
       "name": "Cuaderno de apuntes",
-      "priceUnit": 2.38,
+      "priceUnit": 2.4,
       "porcentaje": 0.25,
       "disponible": 300,
       "photos": [
@@ -65,7 +65,7 @@
       "order": 5,
       "num": "05",
       "name": "Tijera pequeña",
-      "priceUnit": 1.63,
+      "priceUnit": 1.6,
       "porcentaje": 0.25,
       "disponible": 220,
       "photos": [
@@ -78,7 +78,7 @@
       "order": 6,
       "num": "06",
       "name": "Gafas protectoras",
-      "priceUnit": 1.88,
+      "priceUnit": 1.9,
       "porcentaje": 0.25,
       "disponible": 0,
       "photos": [
@@ -104,7 +104,7 @@
       "order": 8,
       "num": "08",
       "name": "Set de 2 Tijeras",
-      "priceUnit": 2.88,
+      "priceUnit": 2.9,
       "porcentaje": 0.25,
       "disponible": 140,
       "photos": [
@@ -118,7 +118,7 @@
       "order": 9,
       "num": "09",
       "name": "Frutero de plastico",
-      "priceUnit": 2.38,
+      "priceUnit": 2.4,
       "porcentaje": 0.25,
       "disponible": 139,
       "photos": [
@@ -145,7 +145,7 @@
       "order": 11,
       "num": "11",
       "name": "Cuchillo Panero 30 cm",
-      "priceUnit": 2.38,
+      "priceUnit": 2.4,
       "porcentaje": 0.25,
       "disponible": 80,
       "photos": [
@@ -170,7 +170,7 @@
       "order": 13,
       "num": "13",
       "name": "Set Cuter + Tijera",
-      "priceUnit": 2.88,
+      "priceUnit": 2.9,
       "porcentaje": 0.25,
       "disponible": 80,
       "photos": [
@@ -184,7 +184,7 @@
       "order": 14,
       "num": "14",
       "name": "Comedero de Perros",
-      "priceUnit": 3.63,
+      "priceUnit": 3.6,
       "porcentaje": 0.25,
       "disponible": 18,
       "photos": [
@@ -197,7 +197,7 @@
       "order": 15,
       "num": "15",
       "name": "Cuchillo de Cocina 7\"",
-      "priceUnit": 2.38,
+      "priceUnit": 2.4,
       "porcentaje": 0.25,
       "disponible": 0,
       "photos": [
@@ -209,7 +209,7 @@
       "order": 16,
       "num": "16",
       "name": "Cuchillo pescador 7\"",
-      "priceUnit": 2.38,
+      "priceUnit": 2.4,
       "porcentaje": 0.25,
       "disponible": 74,
       "photos": [
@@ -222,7 +222,7 @@
       "order": 17,
       "num": "17",
       "name": "Pelador de Papa Facusa",
-      "priceUnit": 3.13,
+      "priceUnit": 3.1,
       "porcentaje": 0.25,
       "disponible": 20,
       "photos": [
@@ -236,7 +236,7 @@
       "order": 18,
       "num": "18",
       "name": "Set de 3 Tijeras",
-      "priceUnit": 3.38,
+      "priceUnit": 3.4,
       "porcentaje": 0.25,
       "disponible": 44,
       "photos": [
