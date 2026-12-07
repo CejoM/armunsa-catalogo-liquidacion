@@ -4,6 +4,10 @@
 /data/productos.json
   Cache-Control: no-cache, must-revalidate
 
+/assets/img/taza1.jpg
+  Content-Type: image/jpeg
+  Cache-Control: public, max-age=86400, must-revalidate
+
 /assets/img/*
   Cache-Control: public, max-age=604800
 
