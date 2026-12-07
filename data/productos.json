@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:39:05Z",
+  "updatedAt": "2026-12-07T16:47:33Z",
   "company": "Inversiones Armunsa E.I.R.L.",
   "whatsapp": "51948206358",
   "whatsappDisplay": "948 206 358",
@@ -388,6 +388,48 @@
       "photos": [
         "assets/img/3peines1.jpg",
         "assets/img/3peines2.jpg"
+      ]
+    },
+    {
+      "id": 20,
+      "order": 20,
+      "num": "20",
+      "name": "Taza Navideña",
+      "priceDozen": 2.0,
+      "dozenTotal": 24.0,
+      "priceBox": null,
+      "boxUnits": null,
+      "boxTotal": null,
+      "savingsPct": null,
+      "inicial": 26,
+      "compras": 0,
+      "ventas": 0,
+      "disponible": 26,
+      "photos": [
+        "assets/img/navidena-1.jpg",
+        "assets/img/navidena-3.jpg",
+        "assets/img/navidena-2.jpg",
+        "assets/img/navidena-4.jpg"
+      ]
+    },
+    {
+      "id": 21,
+      "order": 21,
+      "num": "21",
+      "name": "Taza Navideña con Cucharita",
+      "priceDozen": 2.5,
+      "dozenTotal": 30.0,
+      "priceBox": null,
+      "boxUnits": null,
+      "boxTotal": null,
+      "savingsPct": null,
+      "inicial": 28,
+      "compras": 0,
+      "ventas": 0,
+      "disponible": 28,
+      "photos": [
+        "assets/img/navidena-con-cucharita-2.jpg",
+        "assets/img/navidena-con-cucharita-1.jpg"
       ]
     }
   ]

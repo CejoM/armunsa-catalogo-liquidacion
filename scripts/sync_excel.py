@@ -10,7 +10,9 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-XLSX_PATH = os.path.join(ROOT_DIR, "lista productos antigravity.xlsx")
+XLSX_PATH = os.path.join(ROOT_DIR, "lista-productos-antigravity.xlsx")
+if not os.path.exists(XLSX_PATH):
+    XLSX_PATH = os.path.join(ROOT_DIR, "lista productos antigravity.xlsx")
 IMG_DIR = os.path.join(ROOT_DIR, "assets", "img")
 OUT_JSON = os.path.join(ROOT_DIR, "data", "productos.json")
 MIN_DIR = os.path.join(ROOT_DIR, "Catalogo-Minorista")
@@ -41,6 +43,8 @@ HERO_PRIORITY = {
     "Pelador de Papa Facusa": ["pelador2", "pelador3", "pelador1"],
     "Set de 3 Tijeras": ["3tijeras2", "3tijeras1"],
     "Set de 3 Peines": ["3peines1", "3peines2"],
+    "Taza Navideña": ["navidena-1", "navidena-3", "navidena-2", "navidena-4"],
+    "Taza Navideña con Cucharita": ["navidena-con-cucharita-2", "navidena-con-cucharita-1"],
 }
 
 
