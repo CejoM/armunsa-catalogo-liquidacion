@@ -69,16 +69,17 @@ function renderCard(p, totalCount) {
   ` : "";
 
   const topTagsHtml = isSoldOut
-    ? `<span class="tag soldout">AGOTADO</span>`
+    ? ""
     : `<span class="tag">LIQUIDACIÓN</span>${hasBox ? `<span class="tag terra">PRECIO POR CAJA · -${p.savingsPct}%</span>` : ""}`;
+  const overlaySoldOutHtml = isSoldOut ? `<span class="soldout-overlay-badge">AGOTADO</span>` : "";
 
   let stockPillHtml = "";
   if (isSoldOut) {
-    stockPillHtml = `<span class="stock-pill out">Disponible: 0 und.</span>`;
+    stockPillHtml = `<span class="stock-pill out">Disp: 0 und.</span>`;
   } else if (disp <= 24) {
-    stockPillHtml = `<span class="stock-pill low">Últimas unidades · Disponible: ${disp} und.</span>`;
+    stockPillHtml = `<span class="stock-pill low">Disp: ${disp} und.</span>`;
   } else {
-    stockPillHtml = `<span class="stock-pill">Disponible: ${disp} und.</span>`;
+    stockPillHtml = `<span class="stock-pill">Disp: ${disp} und.</span>`;
   }
 
   let actionBlockHtml = "";
@@ -123,13 +124,16 @@ function renderCard(p, totalCount) {
 
     <button type="button" class="hero-img-btn" data-action="zoom" data-id="${p.id}">
       <img src="${p.photos[st.photoIdx]}" alt="${esc(p.name)}" />
+      ${overlaySoldOutHtml}
       <span class="zoom-hint">Ampliar foto</span>
     </button>
 
     ${thumbsHtml}
 
-    <h2 class="prod-title">${esc(p.name)}</h2>
-    <div class="stock-row">${stockPillHtml}</div>
+    <div class="title-stock-row">
+      <h2 class="prod-title">${esc(p.name)}</h2>
+      ${stockPillHtml}
+    </div>
 
     <div class="prices-grid ${hasBox ? "two" : "one"}">
       <div class="price-card">

@@ -177,16 +177,56 @@ html, body {
   overflow: hidden;
 }
 .card.is-soldout {
-  background: #FAF8F4;
-  border-color: #E6E1D7;
+  background: #F3EFE7;
+  border-color: #DCD6CA;
 }
-.card.is-soldout .hero-img-btn img,
+.card.is-soldout .hero-img-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(28, 28, 27, 0.56);
+  z-index: 2;
+  pointer-events: none;
+}
+.card.is-soldout .hero-img-btn img {
+  filter: grayscale(95%) brightness(0.68) contrast(0.90);
+  opacity: 0.52;
+}
+.card.is-soldout .thumb-btn {
+  position: relative;
+}
+.card.is-soldout .thumb-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(28, 28, 27, 0.46);
+  pointer-events: none;
+}
 .card.is-soldout .thumb-btn img {
-  filter: grayscale(35%);
-  opacity: 0.72;
+  filter: grayscale(95%) brightness(0.70);
+  opacity: 0.50;
 }
 .card.is-soldout .prod-title {
   color: #4A4742;
+}
+.soldout-overlay-badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 4;
+  pointer-events: none;
+  font-family: 'Bahnschrift', 'Segoe UI', sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #D62828;
+  background: rgba(214, 212, 208, 0.80);
+  backdrop-filter: blur(2px);
+  border: 1.5px solid rgba(214, 40, 40, 0.48);
+  padding: 10px 24px;
+  border-radius: 12px;
+  white-space: nowrap;
 }
 
 .card-top {
@@ -226,25 +266,27 @@ html, body {
   color: #F5F3EE;
 }
 
-/* STOCK BADGE */
-.stock-row {
+/* STOCK BADGE (EN LÍNEA CON EL NOMBRE) */
+.title-stock-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 12px;
+  gap: 10px;
+  margin: 12px 0 10px;
 }
 .stock-pill {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
+  flex-shrink: 0;
+  white-space: nowrap;
   background: var(--stock-bg);
   border: 1px solid var(--stock-border);
   color: var(--stock-ink);
   font-family: 'Bahnschrift', 'Segoe UI', sans-serif;
-  font-size: 12px;
+  font-size: 11.5px;
   font-weight: 700;
-  padding: 5px 10px;
+  padding: 4px 9px;
   border-radius: 8px;
   font-variant-numeric: tabular-nums;
 }
@@ -254,8 +296,8 @@ html, body {
   color: var(--terra-dark);
 }
 .stock-pill.out {
-  background: #ECE8DF;
-  border-color: #D8D2C6;
+  background: #E6E1D7;
+  border-color: #CFC9BC;
   color: var(--muted);
 }
 
@@ -285,6 +327,7 @@ html, body {
   position: absolute;
   bottom: 8px;
   right: 8px;
+  z-index: 3;
   background: rgba(28, 28, 27, 0.78);
   color: #FFFFFF;
   font-size: 11px;
@@ -319,10 +362,13 @@ html, body {
 
 /* TITLE & PRICES */
 .prod-title {
-  font-size: 22px;
+  font-size: 19.5px;
   font-weight: 800;
   color: var(--ink);
-  margin: 14px 0 8px;
+  line-height: 1.18;
+  margin: 0;
+  min-width: 0;
+  flex: 1;
   letter-spacing: -0.01em;
 }
 .prices-grid {
