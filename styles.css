@@ -184,13 +184,13 @@ html, body {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(28, 28, 27, 0.56);
+  background: rgba(28, 28, 27, 0.28);
   z-index: 2;
   pointer-events: none;
 }
 .card.is-soldout .hero-img-btn img {
-  filter: grayscale(95%) brightness(0.68) contrast(0.90);
-  opacity: 0.52;
+  filter: grayscale(90%) brightness(0.84) contrast(0.95);
+  opacity: 0.42;
 }
 .card.is-soldout .thumb-btn {
   position: relative;
@@ -199,12 +199,12 @@ html, body {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(28, 28, 27, 0.46);
+  background: rgba(28, 28, 27, 0.23);
   pointer-events: none;
 }
 .card.is-soldout .thumb-btn img {
-  filter: grayscale(95%) brightness(0.70);
-  opacity: 0.50;
+  filter: grayscale(90%) brightness(0.85);
+  opacity: 0.40;
 }
 .card.is-soldout .prod-title {
   color: #4A4742;
