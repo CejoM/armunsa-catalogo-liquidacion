@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:42:24Z",
+  "updatedAt": "2026-12-11T19:36:13Z",
   "company": "Inversiones Armunsa E.I.R.L.",
   "whatsapp": "51948206358",
   "whatsappDisplay": "948 206 358",
@@ -13,7 +13,7 @@
       "name": "Taza colores",
       "priceUnit": 3.1,
       "porcentaje": 0.25,
-      "disponible": 1550,
+      "disponible": 1542,
       "photos": [
         "assets/img/taza1.jpg",
         "assets/img/taza2.jpg",
@@ -264,7 +264,7 @@
       "name": "Taza Navideña",
       "priceUnit": 2.5,
       "porcentaje": 0.25,
-      "disponible": 14,
+      "disponible": 0,
       "photos": [
         "assets/img/navidena-1.jpg",
         "assets/img/navidena-3.jpg",
@@ -279,7 +279,7 @@
       "name": "Taza Navideña con Cucharita",
       "priceUnit": 3.1,
       "porcentaje": 0.25,
-      "disponible": 28,
+      "disponible": 0,
       "photos": [
         "assets/img/navidena-con-cucharita-2.jpg",
         "assets/img/navidena-con-cucharita-1.jpg"
