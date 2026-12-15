@@ -45,6 +45,7 @@ HERO_PRIORITY = {
     "Set de 3 Peines": ["3peines1", "3peines2"],
     "Taza Navideña": ["navidena-1", "navidena-3", "navidena-2", "navidena-4"],
     "Taza Navideña con Cucharita": ["navidena-con-cucharita-2", "navidena-con-cucharita-1"],
+    "Tomatodo": ["tomatodo2", "tomatodo1", "tomatodo3"],
 }
 
 
