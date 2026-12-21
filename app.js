@@ -41,7 +41,7 @@ function orderedProducts() {
 
 function renderCard(p, totalCount) {
   const st = state[p.id];
-  const hasBox = p.priceBox !== null;
+  const hasBox = p.priceBox !== null && Number(p.boxUnits) > 0;
   const disp = Number(p.disponible) || 0;
   const isSoldOut = disp <= 0;
   const sub = lineSubtotal(p, st);
@@ -60,9 +60,13 @@ function renderCard(p, totalCount) {
       `).join("") + `</div>`
     : "";
 
+  const boxTagLabel = (p.savingsPct && p.savingsPct > 0)
+    ? `PRECIO POR CAJA · -${p.savingsPct}%`
+    : "PRECIO POR CAJA";
+
   const boxPriceHtml = hasBox ? `
     <div class="price-card terra">
-      <div class="pk">PRECIO POR CAJA · -${p.savingsPct}%</div>
+      <div class="pk">${boxTagLabel}</div>
       <div class="pv">${money(p.priceBox)} <span>c/u</span></div>
       <div class="ps">Caja x ${p.boxUnits} und.: ${money(p.boxTotal)}</div>
     </div>
@@ -70,7 +74,7 @@ function renderCard(p, totalCount) {
 
   const topTagsHtml = isSoldOut
     ? ""
-    : `<span class="tag">LIQUIDACIÓN</span>${hasBox ? `<span class="tag terra">PRECIO POR CAJA · -${p.savingsPct}%</span>` : ""}`;
+    : `<span class="tag">LIQUIDACIÓN</span>${hasBox ? `<span class="tag terra">${boxTagLabel}</span>` : ""}`;
   const overlaySoldOutHtml = isSoldOut ? `<span class="soldout-overlay-badge">AGOTADO</span>` : "";
 
   let stockPillHtml = "";

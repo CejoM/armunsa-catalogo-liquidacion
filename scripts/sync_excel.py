@@ -101,6 +101,8 @@ def load_excel_products(xlsx_path: str):
             col_map["name"] = col_letter
         elif "docena" in t_low:
             col_map["dozen"] = col_letter
+        elif "unidades" in t_low and "caja" in t_low:
+            col_map["box_units"] = col_letter
         elif "caja" in t_low:
             col_map["box"] = col_letter
         elif "archivo" in t_low:
@@ -132,11 +134,16 @@ def load_excel_products(xlsx_path: str):
 
         price_dozen = round(to_number(r.get(col_map["dozen"]), 0.0), 4)
         raw_box = r.get(col_map.get("box", ""))
-        price_box = (
-            round(float(raw_box), 6)
+        raw_box_val = (
+            float(raw_box)
             if raw_box not in (None, "", "0") and float(raw_box) > 0
             else None
         )
+        if "box_units" in col_map:
+            raw_box_units = r.get(col_map["box_units"])
+            parsed_box_units = int(round(to_number(raw_box_units, 0.0)))
+        else:
+            parsed_box_units = 48
 
         inicial = int(round(to_number(r.get(col_map.get("inicial", "")), 0.0)))
         compras = int(round(to_number(r.get(col_map.get("compras", "")), 0.0)))
@@ -167,12 +174,21 @@ def load_excel_products(xlsx_path: str):
                 )
             photo_paths.append(rel_path)
 
-        box_units = 48 if price_box is not None else None
-        savings_pct = (
-            round((1.0 - (price_box / price_dozen)) * 100)
-            if price_box is not None and price_dozen > 0
-            else None
-        )
+        if raw_box_val is not None and parsed_box_units > 0:
+            box_units = parsed_box_units
+            if price_dozen > 0 and raw_box_val > price_dozen and (raw_box_val / box_units) <= (price_dozen * 1.05):
+                box_total = round(raw_box_val, 2)
+                price_box = raw_box_val / box_units
+            else:
+                price_box = raw_box_val
+                box_total = round(raw_box_val * box_units, 2)
+            raw_savings = round((1.0 - (price_box / price_dozen)) * 100) if price_dozen > 0 else 0
+            savings_pct = raw_savings if raw_savings > 0 else None
+        else:
+            price_box = None
+            box_units = None
+            box_total = None
+            savings_pct = None
 
         # Formula obligatoria minorista: REDONDEAR(PrecioDocena * (1 + Porcentaje), 1) -> segundo decimal siempre en 0
         if "porcentaje" in col_map:
@@ -198,7 +214,7 @@ def load_excel_products(xlsx_path: str):
                 "dozenTotal": round(price_dozen * 12, 2),
                 "priceBox": round(price_box, 2) if price_box is not None else None,
                 "boxUnits": box_units,
-                "boxTotal": round(price_box * box_units, 2) if price_box is not None else None,
+                "boxTotal": box_total,
                 "savingsPct": savings_pct,
                 "porcentaje": round(porcentaje, 4),
                 "priceUnit": price_unit,
