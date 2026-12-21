@@ -92,8 +92,8 @@ function renderCard(p, totalCount) {
   } else {
     const modeSwitchHtml = hasBox ? `
       <div class="mode-switch">
-        <button type="button" class="mode-btn ${st.mode === "dozen" ? "active" : ""}" data-action="mode" data-id="${p.id}" data-mode="dozen">Docena (${money(p.dozenTotal)})</button>
         <button type="button" class="mode-btn ${st.mode === "box" ? "active" : ""}" data-action="mode" data-id="${p.id}" data-mode="box">Caja x${p.boxUnits} (${money(p.boxTotal)})</button>
+        <button type="button" class="mode-btn ${st.mode === "dozen" ? "active" : ""}" data-action="mode" data-id="${p.id}" data-mode="dozen">Docena (${money(p.dozenTotal)})</button>
       </div>
     ` : "";
 
@@ -140,12 +140,12 @@ function renderCard(p, totalCount) {
     </div>
 
     <div class="prices-grid ${hasBox ? "two" : "one"}">
+      ${boxPriceHtml}
       <div class="price-card">
         <div class="pk">PRECIO POR DOCENA</div>
         <div class="pv">${money(p.priceDozen)} <span>c/u</span></div>
         <div class="ps">Docena (12 und.): ${money(p.dozenTotal)}</div>
       </div>
-      ${boxPriceHtml}
     </div>
 
     ${actionBlockHtml}

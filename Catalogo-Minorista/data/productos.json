@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:30:21Z",
+  "updatedAt": "2026-12-21T17:40:03Z",
   "company": "Inversiones Armunsa E.I.R.L.",
   "whatsapp": "51948206358",
   "whatsappDisplay": "948 206 358",
@@ -38,7 +38,7 @@
       "order": 3,
       "num": "03",
       "name": "Audifono Ewtto",
-      "priceUnit": 2.8,
+      "priceUnit": 3.1,
       "porcentaje": 0.25,
       "disponible": 300,
       "photos": [
@@ -91,7 +91,7 @@
       "order": 7,
       "num": "07",
       "name": "Set de Vasos Pisqueros",
-      "priceUnit": 4.9,
+      "priceUnit": 5.5,
       "porcentaje": 0.25,
       "disponible": 150,
       "photos": [
