@@ -52,7 +52,15 @@ HERO_PRIORITY = {
 def to_number(val, default=0.0):
     if val is None or str(val).strip() == "":
         return default
-    return float(val)
+    try:
+        return float(val)
+    except (ValueError, TypeError):
+        return default
+
+
+def parse_positive_float(val):
+    num = to_number(val, 0.0)
+    return num if num > 0 else None
 
 
 def load_excel_products(xlsx_path: str):
@@ -103,8 +111,10 @@ def load_excel_products(xlsx_path: str):
             col_map["dozen"] = col_letter
         elif "unidades" in t_low and "caja" in t_low:
             col_map["box_units"] = col_letter
+        elif "unidad" in t_low and "caja" in t_low:
+            col_map["box_unit_price"] = col_letter
         elif "caja" in t_low:
-            col_map["box"] = col_letter
+            col_map["box_total"] = col_letter
         elif "archivo" in t_low:
             col_map["files"] = col_letter
         elif t_low == "inicial":
@@ -133,12 +143,8 @@ def load_excel_products(xlsx_path: str):
             continue
 
         price_dozen = round(to_number(r.get(col_map["dozen"]), 0.0), 4)
-        raw_box = r.get(col_map.get("box", ""))
-        raw_box_val = (
-            float(raw_box)
-            if raw_box not in (None, "", "0") and float(raw_box) > 0
-            else None
-        )
+        raw_box_total = parse_positive_float(r.get(col_map.get("box_total", "")))
+        raw_box_unit = parse_positive_float(r.get(col_map.get("box_unit_price", "")))
         if "box_units" in col_map:
             raw_box_units = r.get(col_map["box_units"])
             parsed_box_units = int(round(to_number(raw_box_units, 0.0)))
@@ -174,14 +180,21 @@ def load_excel_products(xlsx_path: str):
                 )
             photo_paths.append(rel_path)
 
-        if raw_box_val is not None and parsed_box_units > 0:
+        if parsed_box_units > 0 and (raw_box_total is not None or raw_box_unit is not None):
             box_units = parsed_box_units
-            if price_dozen > 0 and raw_box_val > price_dozen and (raw_box_val / box_units) <= (price_dozen * 1.05):
-                box_total = round(raw_box_val, 2)
-                price_box = raw_box_val / box_units
+            if "box_unit_price" in col_map and raw_box_total is not None:
+                box_total = round(raw_box_total, 2)
+                price_box = raw_box_total / box_units
+            elif raw_box_total is not None:
+                if price_dozen > 0 and raw_box_total > price_dozen and (raw_box_total / box_units) <= (price_dozen * 1.05):
+                    box_total = round(raw_box_total, 2)
+                    price_box = raw_box_total / box_units
+                else:
+                    price_box = raw_box_total
+                    box_total = round(raw_box_total * box_units, 2)
             else:
-                price_box = raw_box_val
-                box_total = round(raw_box_val * box_units, 2)
+                price_box = raw_box_unit
+                box_total = round(raw_box_unit * box_units, 2)
             raw_savings = round((1.0 - (price_box / price_dozen)) * 100) if price_dozen > 0 else 0
             savings_pct = raw_savings if raw_savings > 0 else None
         else:
